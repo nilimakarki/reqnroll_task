@@ -1,0 +1,10 @@
+{
+    "language": {
+        "feature": "en-us"
+    },
+    "bindingAssemblies": [
+        {
+            "assembly": "reqnroll_saucedemo"
+        }
+    ]
+}
